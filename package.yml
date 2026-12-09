@@ -1,0 +1,18 @@
+package: shiery.dstatus
+version: 2.26.11
+name: DStatus
+description: 服务器监控与 AI 运维面板（VPS 资源监控、网络质量、告警、WebSSH）
+min_os_version: 1.5.0
+author: DStatus (fev125)
+homepage: https://dstatus.sh
+license: commercial
+permissions:
+  required:
+    - net.internet
+locales:
+  zh:
+    name: DStatus
+    description: 服务器监控与 AI 运维面板（VPS 资源监控、网络质量、告警、WebSSH）
+  en:
+    name: DStatus
+    description: Server monitoring and AI ops panel

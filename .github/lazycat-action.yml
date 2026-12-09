@@ -1,0 +1,40 @@
+version: 1
+
+project:
+  root: .
+  build_config: lzc-build.yml
+  package_file: package.yml
+  output: dist/dstatus.lpk
+  target_arch: amd64
+
+update:
+  strategy: publish
+  allow_downgrade: false
+  sync_license: false
+  version_source:
+    type: image
+    image: dstatus
+    bump: patch
+
+build:
+  run_buildscript: false
+
+images:
+  - id: dstatus
+    target: service
+    service: dstatus
+    source: ghcr.io/fev125/dzstatus
+    channel: custom
+    sort: created
+    tag_regex: '^stable$'
+    delivery:
+      mode: direct
+
+stores:
+  official:
+    enabled: false
+  private:
+    enabled: true
+    skip_if_version_exists: true
+    name: DStatus
+    summary: 服务器监控与 AI 运维面板（VPS 资源监控、网络质量、告警、WebSSH），自动按上游镜像摘要锁定发版。
