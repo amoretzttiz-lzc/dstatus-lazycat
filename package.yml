@@ -1,5 +1,5 @@
 package: shiery.dstatus
-version: 2.26.11
+version: 2.26.12
 name: DStatus
 description: 服务器监控与 AI 运维面板（VPS 资源监控、网络质量、告警、WebSSH）
 min_os_version: 1.5.0

@@ -4,7 +4,7 @@ application:
     - /=http://dstatus.shiery.dstatus.lzcapp:5555
 services:
   dstatus:
-    image: ghcr.io/fev125/dzstatus:stable
+    image: ghcr.io/fev125/dzstatus:stable@sha256:d56ca753740ee67219bd8ffdf51cee890884f15d03df2828ec358102db495e29
     binds:
       - /lzcapp/var/data:/app/data
       - /lzcapp/var/logs:/app/logs
