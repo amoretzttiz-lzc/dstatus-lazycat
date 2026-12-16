@@ -4,8 +4,8 @@ application:
     - /=http://dstatus.shiery.dstatus.lzcapp:5555
 services:
   dstatus:
-    # upstream: ghcr.io/fev125/dzstatus:stable@sha256:11cbca42e979b138bcaf3e50886644d955438c6fa2ab939a1d19e43f494bae83
-    image: ghcr.io/fev125/dzstatus:stable@sha256:11cbca42e979b138bcaf3e50886644d955438c6fa2ab939a1d19e43f494bae83
+    # upstream: ghcr.io/fev125/dzstatus:stable@sha256:66f3a318165e334aa672fe0d10e90f353f83af0200f489ca8e985d2e03f37a94
+    image: ghcr.io/fev125/dzstatus:stable@sha256:66f3a318165e334aa672fe0d10e90f353f83af0200f489ca8e985d2e03f37a94
     binds:
       - /lzcapp/var/data:/app/data
       - /lzcapp/var/logs:/app/logs
